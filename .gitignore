@@ -1,0 +1,19 @@
+# Python virtual environment
+venv/
+funie_env/
+
+# Large model files
+*.pth
+*.h5
+
+# Datasets
+data/
+
+# Generated output folders
+unet_output*/
+funie_gan_output*/
+
+# IDE / OS junk
+__pycache__/
+.vscode/
+.idea/
